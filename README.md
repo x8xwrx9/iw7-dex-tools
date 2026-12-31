@@ -1,4 +1,4 @@
-# iw7-controller-tool
+# iw7-dex-tools
 
 Windows application for input processing and controller diagnostics.
 
